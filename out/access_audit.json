@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-11-30T19:02:33Z",
+  "audited_at": "2026-12-07T19:21:16Z",
   "user_agent": "EverBetter-TiC-Crawler/1.0 (+chris@thechrisoneil.com)",
   "robots": [
     {
@@ -218,7 +218,7 @@
     {
       "payer_id": "bcbs-michigan-employer",
       "role": "mrf_sample",
-      "url": "https://bcbsm.sapphiremrfhub.com/mrfs/202611/2026-10-01_BCBSMI_Blue-Cross-Blue-Shield-of-Michigan-Traditional_allowed-amounts.json.gz",
+      "url": "https://bcbsm.sapphiremrfhub.com/mrfs/202612/2026-11-01_BCBSMI_Blue-Cross-Blue-Shield-of-Michigan-Traditional_allowed-amounts.json.gz",
       "robots_allows_us": true,
       "robots_allows": {
         "*": true,
@@ -294,7 +294,7 @@
     {
       "payer_id": "bcbs-michigan-group",
       "role": "mrf_sample",
-      "url": "https://bcbsm.sapphiremrfhub.com/mrfs/202611/2026-10-01_BCBSMI_Blue-Cross-Blue-Shield-of-Michigan_allowed-amounts.json.gz",
+      "url": "https://bcbsm.sapphiremrfhub.com/mrfs/202612/2026-11-01_BCBSMI_Blue-Cross-Blue-Shield-of-Michigan_allowed-amounts.json.gz",
       "robots_allows_us": true,
       "robots_allows": {
         "*": true,
@@ -313,7 +313,7 @@
     {
       "payer_id": "bcbs-michigan-group",
       "role": "mrf_sample",
-      "url": "https://bcbsmi.mrf.bcbs.com/2026-11_020_02I0_in-network-rates_1_of_2.json.gz?&Expires=1797861651&Signature=qLhivemhfQ8YVOkh~rHYuraCK1qchBlWVn2QnWmcoa1zk7VU08lypGIBiyk10Py3JaLkxZvjvkUwkDs0NLN3yEuPFpoYWAr2UZBt3nPsfzQF2Ph~GzluJ2NFgtESh8W8AF5w0xlQk~8Syr2gcUvB5el6eFgVSYSS6baiHfMZOW65~rLYUk-7~z9SPt1OlSndBORKPOpJPDGOsNdAQcwnDbStrXBD6IzaahDHRwcug3h1m3OI8z80yOdWmRlhNZxFhZbHmn5mIKCS7IfbLtx19tesPpgkViy0WXd8VQwIlbsA9YxGIKm4PtTdvPX4A6PY8cCztKnlsRIJjTwhwk5L3w__&Key-Pair-Id=K27TQMT39R1C8A",
+      "url": "https://bcbsmi.mrf.bcbs.com/2026-12_020_02I0_in-network-rates_1_of_2.json.gz?&Expires=1800540055&Signature=370qfmx-wY8hG6nBXpdanroYHdw3gWhXIj7XSFHi0gA-E5yCgKW~zimcNcQK54ElBbKk0imlZ5EN4ZGgYQUwriSAWFwmGSWmJLqWjD3BMHa1mT8c4RhVHgs3CRGOiWBZ-3ev0skUTkU91pEOcKzwCtCA4-bCffx1XibHaa-wzKNs8Yn~yfsyWqxkbaNXdWPaCTdK7BgWz1UGn9-G9sv05qqey-OBagrcU6MlV9LwCWRXg~YNKsa1iueapJjgS67MPmqYysnw03JM1VQAXIVH--ajPYe42z0AF8cwSXxx0Pu1h4t5WESg~ske1ngYOMbET1TpGaVpw~euIVcEWaDgfA__&Key-Pair-Id=K27TQMT39R1C8A",
       "robots_allows_us": true,
       "robots_allows": {
         "*": true,
