@@ -1,0 +1,398 @@
+{
+  "args": {
+    "force": false,
+    "payers": [
+      "bcbs-kansas",
+      "bcbs-michigan-employer",
+      "bcbs-michigan-group",
+      "bcbs-mississippi",
+      "bcbs-mississippi-state-employees",
+      "centene-ambetter",
+      "centene-fidelis",
+      "centene-health-net",
+      "qualchoice"
+    ],
+    "raw": false
+  },
+  "finished_at": "2026-12-15T01:28:43Z",
+  "results": [
+    {
+      "access_status": "waf_blocked",
+      "crawled_at": "2026-12-15T01:27:16Z",
+      "error": "waf_blocked 403 https://mrf.secure.bcbsks.com/api/filedownloadhttptrigger?name=table-of-contents&ext=json [cloudflare_challenge]",
+      "mrf_count": 0,
+      "outputs": [],
+      "payer_id": "bcbs-kansas",
+      "raw_bytes": 0,
+      "schema_valid": null,
+      "status": "failed",
+      "toc_bytes": 0,
+      "toc_last_updated_on": "",
+      "toc_sha256": "",
+      "toc_url": "",
+      "total_bytes": 0,
+      "validation": null
+    },
+    {
+      "access_status": "ok",
+      "crawled_at": "2026-12-15T01:27:17Z",
+      "error": "",
+      "mrf_count": 534,
+      "outputs": [],
+      "payer_id": "bcbs-michigan-employer",
+      "raw_bytes": 0,
+      "schema_valid": false,
+      "status": "unchanged",
+      "toc_bytes": 301192,
+      "toc_last_updated_on": "2026-12-01",
+      "toc_sha256": "1b4d1e4ba1e15306a0e4fd7728d4c03d45126bc95541d46f71b9c96e8984806f",
+      "toc_url": "https://bcbsm.sapphiremrfhub.com/tocs/current/blue_cross_blue_shield_of_michigan_employer",
+      "total_bytes": 0,
+      "validation": {
+        "error_count": 10,
+        "error_kinds": [
+          {
+            "count": 5,
+            "examples": [
+              "reporting_structure[0].reporting_plans[0].plan_id_type",
+              "reporting_structure[1].reporting_plans[0].plan_id_type",
+              "reporting_structure[2].reporting_plans[0].plan_id_type",
+              "reporting_structure[3].reporting_plans[0].plan_id_type",
+              "reporting_structure[4].reporting_plans[0].plan_id_type"
+            ],
+            "kind": "reporting_structure[*].reporting_plans[*].plan_id_type: 'EIN' is not one of ['ein', 'hios']"
+          },
+          {
+            "count": 5,
+            "examples": [
+              "reporting_structure[0].reporting_plans[0].plan_market_type",
+              "reporting_structure[1].reporting_plans[0].plan_market_type",
+              "reporting_structure[2].reporting_plans[0].plan_market_type",
+              "reporting_structure[3].reporting_plans[0].plan_market_type",
+              "reporting_structure[4].reporting_plans[0].plan_market_type"
+            ],
+            "kind": "reporting_structure[*].reporting_plans[*].plan_market_type: 'Group' is not one of ['group', 'individual']"
+          }
+        ],
+        "errors": [
+          "reporting_structure[0].reporting_plans[0].plan_id_type: 'EIN' is not one of ['ein', 'hios']",
+          "reporting_structure[0].reporting_plans[0].plan_market_type: 'Group' is not one of ['group', 'individual']",
+          "reporting_structure[1].reporting_plans[0].plan_id_type: 'EIN' is not one of ['ein', 'hios']",
+          "reporting_structure[1].reporting_plans[0].plan_market_type: 'Group' is not one of ['group', 'individual']",
+          "reporting_structure[2].reporting_plans[0].plan_id_type: 'EIN' is not one of ['ein', 'hios']",
+          "reporting_structure[2].reporting_plans[0].plan_market_type: 'Group' is not one of ['group', 'individual']",
+          "reporting_structure[3].reporting_plans[0].plan_id_type: 'EIN' is not one of ['ein', 'hios']",
+          "reporting_structure[3].reporting_plans[0].plan_market_type: 'Group' is not one of ['group', 'individual']",
+          "reporting_structure[4].reporting_plans[0].plan_id_type: 'EIN' is not one of ['ein', 'hios']",
+          "reporting_structure[4].reporting_plans[0].plan_market_type: 'Group' is not one of ['group', 'individual']"
+        ],
+        "file_version": "2.0.0",
+        "invalid_items": 5,
+        "item_count": 5,
+        "pinned_version": "2.2.1",
+        "valid": false
+      }
+    },
+    {
+      "access_status": "ok",
+      "crawled_at": "2026-12-15T01:27:20Z",
+      "error": "",
+      "mrf_count": 297,
+      "outputs": [],
+      "payer_id": "bcbs-michigan-group",
+      "raw_bytes": 0,
+      "schema_valid": false,
+      "status": "unchanged",
+      "toc_bytes": 307962,
+      "toc_last_updated_on": "2026-12-01",
+      "toc_sha256": "55b5c40fc695be5f7be77b018af32dc74adbcafaec0b19382671825026625aca",
+      "toc_url": "https://bcbsm.sapphiremrfhub.com/tocs/current/blue_cross_blue_shield_of_michigan",
+      "total_bytes": 0,
+      "validation": {
+        "error_count": 43,
+        "error_kinds": [
+          {
+            "count": 21,
+            "examples": [
+              "reporting_structure[0].reporting_plans[0].plan_id_type",
+              "reporting_structure[1].reporting_plans[0].plan_id_type",
+              "reporting_structure[1].reporting_plans[1].plan_id_type",
+              "reporting_structure[1].reporting_plans[2].plan_id_type",
+              "reporting_structure[1].reporting_plans[3].plan_id_type"
+            ],
+            "kind": "reporting_structure[*].reporting_plans[*].plan_id_type: 'HIOS' is not one of ['ein', 'hios']"
+          },
+          {
+            "count": 12,
+            "examples": [
+              "reporting_structure[0].reporting_plans[0].plan_market_type",
+              "reporting_structure[1].reporting_plans[1].plan_market_type",
+              "reporting_structure[1].reporting_plans[2].plan_market_type",
+              "reporting_structure[1].reporting_plans[5].plan_market_type",
+              "reporting_structure[1].reporting_plans[6].plan_market_type"
+            ],
+            "kind": "reporting_structure[*].reporting_plans[*].plan_market_type: 'Individual' is not one of ['group', 'individual']"
+          },
+          {
+            "count": 9,
+            "examples": [
+              "reporting_structure[1].reporting_plans[0].plan_market_type",
+              "reporting_structure[1].reporting_plans[3].plan_market_type",
+              "reporting_structure[1].reporting_plans[4].plan_market_type",
+              "reporting_structure[2].reporting_plans[0].plan_market_type",
+              "reporting_structure[3].reporting_plans[0].plan_market_type"
+            ],
+            "kind": "reporting_structure[*].reporting_plans[*].plan_market_type: 'Group' is not one of ['group', 'individual']"
+          },
+          {
+            "count": 1,
+            "examples": [
+              "reporting_structure[6].allowed_amount_file.location"
+            ],
+            "kind": "reporting_structure[*].allowed_amount_file.location: 'Missing file' does not match '^https://'"
+          }
+        ],
+        "errors": [
+          "reporting_structure[0].reporting_plans[0].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[0].reporting_plans[0].plan_market_type: 'Individual' is not one of ['group', 'individual']",
+          "reporting_structure[1].reporting_plans[0].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[1].reporting_plans[0].plan_market_type: 'Group' is not one of ['group', 'individual']",
+          "reporting_structure[1].reporting_plans[1].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[1].reporting_plans[1].plan_market_type: 'Individual' is not one of ['group', 'individual']",
+          "reporting_structure[1].reporting_plans[2].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[1].reporting_plans[2].plan_market_type: 'Individual' is not one of ['group', 'individual']",
+          "reporting_structure[1].reporting_plans[3].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[1].reporting_plans[3].plan_market_type: 'Group' is not one of ['group', 'individual']",
+          "reporting_structure[1].reporting_plans[4].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[1].reporting_plans[4].plan_market_type: 'Group' is not one of ['group', 'individual']",
+          "reporting_structure[1].reporting_plans[5].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[1].reporting_plans[5].plan_market_type: 'Individual' is not one of ['group', 'individual']",
+          "reporting_structure[1].reporting_plans[6].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[1].reporting_plans[6].plan_market_type: 'Individual' is not one of ['group', 'individual']",
+          "reporting_structure[2].reporting_plans[0].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[2].reporting_plans[0].plan_market_type: 'Group' is not one of ['group', 'individual']",
+          "reporting_structure[2].reporting_plans[1].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[2].reporting_plans[1].plan_market_type: 'Individual' is not one of ['group', 'individual']",
+          "reporting_structure[3].reporting_plans[0].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[3].reporting_plans[0].plan_market_type: 'Group' is not one of ['group', 'individual']",
+          "reporting_structure[3].reporting_plans[1].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[3].reporting_plans[1].plan_market_type: 'Individual' is not one of ['group', 'individual']",
+          "reporting_structure[4].reporting_plans[0].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[4].reporting_plans[0].plan_market_type: 'Group' is not one of ['group', 'individual']",
+          "reporting_structure[4].reporting_plans[1].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[4].reporting_plans[1].plan_market_type: 'Individual' is not one of ['group', 'individual']",
+          "reporting_structure[5].reporting_plans[0].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[5].reporting_plans[0].plan_market_type: 'Individual' is not one of ['group', 'individual']",
+          "reporting_structure[6].allowed_amount_file.location: 'Missing file' does not match '^https://'",
+          "reporting_structure[6].reporting_plans[0].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[6].reporting_plans[0].plan_market_type: 'Individual' is not one of ['group', 'individual']",
+          "reporting_structure[6].reporting_plans[1].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[6].reporting_plans[1].plan_market_type: 'Group' is not one of ['group', 'individual']",
+          "reporting_structure[7].reporting_plans[0].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[7].reporting_plans[0].plan_market_type: 'Individual' is not one of ['group', 'individual']",
+          "reporting_structure[7].reporting_plans[1].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[7].reporting_plans[1].plan_market_type: 'Group' is not one of ['group', 'individual']",
+          "reporting_structure[8].reporting_plans[0].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[8].reporting_plans[0].plan_market_type: 'Group' is not one of ['group', 'individual']",
+          "reporting_structure[8].reporting_plans[1].plan_id_type: 'HIOS' is not one of ['ein', 'hios']",
+          "reporting_structure[8].reporting_plans[1].plan_market_type: 'Individual' is not one of ['group', 'individual']"
+        ],
+        "file_version": "2.0.0",
+        "invalid_items": 9,
+        "item_count": 9,
+        "pinned_version": "2.2.1",
+        "valid": false
+      }
+    },
+    {
+      "access_status": "ok",
+      "crawled_at": "2026-12-15T01:27:21Z",
+      "error": "",
+      "mrf_count": 522,
+      "outputs": [],
+      "payer_id": "bcbs-mississippi",
+      "raw_bytes": 0,
+      "schema_valid": false,
+      "status": "unchanged",
+      "toc_bytes": 1638284,
+      "toc_last_updated_on": "2026-11-20",
+      "toc_sha256": "34a02bfa741454eb7872a7b95adf35c0924f30718c16a3e45ac24795d1e1e4c5",
+      "toc_url": "https://tcr.bcbsms.com/Table_of_Contents/Local_TOC.json",
+      "total_bytes": 0,
+      "validation": {
+        "error_count": 1,
+        "error_kinds": [
+          {
+            "count": 1,
+            "examples": [
+              "reporting_structure[0].in_network_files"
+            ],
+            "kind": "reporting_structure[*].in_network_files: [{'description': 'in-network file', 'location': '<url>'}, {'description': 'in-network file', 'location': '<url>'}, {'description': 'in-network file', 'location': '<url>'}, {'description': 'in-network"
+          }
+        ],
+        "errors": [
+          "reporting_structure[0].in_network_files: [{'description': 'in-network file', 'location': 'https://bcbsms.mrf.bcbs.com/2026-11_510_01C0_in-network-rates_18_of_29.json.gz?&Expires=1797861651&Signature=45lVmxThaGV~e6js5YvIiXP3B3fH2DXMk6xOp436Yoh~kxkswrXmuZ4FIRayyLfvW7GiiI1Y21oQm~OkYfTMvAeXvmvZ73yuABmNL"
+        ],
+        "file_version": "2.0.0",
+        "invalid_items": 1,
+        "item_count": 1,
+        "pinned_version": "2.2.1",
+        "valid": false
+      }
+    },
+    {
+      "access_status": "ok",
+      "crawled_at": "2026-12-15T01:27:36Z",
+      "error": "",
+      "mrf_count": 522,
+      "outputs": [],
+      "payer_id": "bcbs-mississippi-state-employees",
+      "raw_bytes": 0,
+      "schema_valid": false,
+      "status": "unchanged",
+      "toc_bytes": 343254,
+      "toc_last_updated_on": "2026-11-20",
+      "toc_sha256": "63083556fc9ed3cbceee8987b3534439726621fdc6ffa44ae908e62543fa71ba",
+      "toc_url": "https://tcr.bcbsms.com/Table_of_Contents/State_TOC.json",
+      "total_bytes": 0,
+      "validation": {
+        "error_count": 1,
+        "error_kinds": [
+          {
+            "count": 1,
+            "examples": [
+              "reporting_structure[0].in_network_files"
+            ],
+            "kind": "reporting_structure[*].in_network_files: [{'description': 'in-network file', 'location': '<url>'}, {'description': 'in-network file', 'location': '<url>'}, {'description': 'in-network file', 'location': '<url>'}, {'description': 'in-network"
+          }
+        ],
+        "errors": [
+          "reporting_structure[0].in_network_files: [{'description': 'in-network file', 'location': 'https://bcbsms.mrf.bcbs.com/2026-11_510_01C0_in-network-rates_18_of_29.json.gz?&Expires=1797861651&Signature=45lVmxThaGV~e6js5YvIiXP3B3fH2DXMk6xOp436Yoh~kxkswrXmuZ4FIRayyLfvW7GiiI1Y21oQm~OkYfTMvAeXvmvZ73yuABmNL"
+        ],
+        "file_version": "2.0.0",
+        "invalid_items": 1,
+        "item_count": 1,
+        "pinned_version": "2.2.1",
+        "valid": false
+      }
+    },
+    {
+      "access_status": "ok",
+      "crawled_at": "2026-12-15T01:27:38Z",
+      "error": "",
+      "mrf_count": 52,
+      "outputs": [
+        "toc/centene-ambetter/2026-12-15.json.gz",
+        "manifests/centene-ambetter/2026-12-15.csv"
+      ],
+      "payer_id": "centene-ambetter",
+      "raw_bytes": 0,
+      "schema_valid": true,
+      "status": "ok",
+      "toc_bytes": 369084,
+      "toc_last_updated_on": "2026-12-03",
+      "toc_sha256": "e874729173aeabb388d93d00c714147522b05b41071f524905ec8219528342e0",
+      "toc_url": "https://www.centene.com/content/dam/centene/Centene%20Corporate/json/DOCUMENT/2026-12-03_ambetter_index.json",
+      "total_bytes": 3527388304,
+      "validation": {
+        "error_count": 0,
+        "error_kinds": [],
+        "errors": [],
+        "file_version": "2.0.0",
+        "invalid_items": 0,
+        "item_count": 26,
+        "pinned_version": "2.2.1",
+        "valid": true
+      }
+    },
+    {
+      "access_status": "ok",
+      "crawled_at": "2026-12-15T01:28:32Z",
+      "error": "",
+      "mrf_count": 2,
+      "outputs": [
+        "toc/centene-fidelis/2026-12-15.json.gz",
+        "manifests/centene-fidelis/2026-12-15.csv"
+      ],
+      "payer_id": "centene-fidelis",
+      "raw_bytes": 0,
+      "schema_valid": true,
+      "status": "ok",
+      "toc_bytes": 18706,
+      "toc_last_updated_on": "2026-12-03",
+      "toc_sha256": "baa340af3850781748531dbc3dda44c9412f14f1587d40132bb06e02f07a66d6",
+      "toc_url": "https://www.centene.com/content/dam/centene/Centene%20Corporate/json/DOCUMENT/2026-12-03_fidelis_index.json",
+      "total_bytes": 50959205,
+      "validation": {
+        "error_count": 0,
+        "error_kinds": [],
+        "errors": [],
+        "file_version": "2.0.0",
+        "invalid_items": 0,
+        "item_count": 1,
+        "pinned_version": "2.2.1",
+        "valid": true
+      }
+    },
+    {
+      "access_status": "ok",
+      "crawled_at": "2026-12-15T01:28:36Z",
+      "error": "",
+      "mrf_count": 4,
+      "outputs": [
+        "toc/centene-health-net/2026-12-15.json.gz",
+        "manifests/centene-health-net/2026-12-15.csv"
+      ],
+      "payer_id": "centene-health-net",
+      "raw_bytes": 0,
+      "schema_valid": true,
+      "status": "ok",
+      "toc_bytes": 441964,
+      "toc_last_updated_on": "2026-12-03",
+      "toc_sha256": "7a8b4220bb6576427acbdea8b37bda86f45d044677ab2d74d5ab6fc8a71912b2",
+      "toc_url": "https://www.centene.com/content/dam/centene/Centene%20Corporate/json/DOCUMENT/2026-12-03_healthnet_index.json",
+      "total_bytes": 202618696,
+      "validation": {
+        "error_count": 0,
+        "error_kinds": [],
+        "errors": [],
+        "file_version": "2.0.0",
+        "invalid_items": 0,
+        "item_count": 2,
+        "pinned_version": "2.2.1",
+        "valid": true
+      }
+    },
+    {
+      "access_status": "no_toc_url",
+      "crawled_at": "2026-12-15T01:28:42Z",
+      "error": "no_toc_url",
+      "mrf_count": 0,
+      "outputs": [],
+      "payer_id": "qualchoice",
+      "raw_bytes": 0,
+      "schema_valid": null,
+      "status": "skipped",
+      "toc_bytes": 0,
+      "toc_last_updated_on": "",
+      "toc_sha256": "",
+      "toc_url": "",
+      "total_bytes": 0,
+      "validation": null
+    }
+  ],
+  "run_id": "20261215T012716Z",
+  "schema_version": "2.2.1",
+  "summary": {
+    "by_status": {
+      "failed": 1,
+      "ok": 3,
+      "skipped": 1,
+      "unchanged": 4
+    },
+    "mrf_bytes": 3780966205,
+    "mrf_urls": 58,
+    "payers": 9,
+    "toc_bytes": 3420446
+  }
+}
